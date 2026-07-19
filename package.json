@@ -1,0 +1,16 @@
+{
+  "name": "all_in_one",
+  "module": "index.ts",
+  "type": "module",
+  "private": true,
+  "devDependencies": {
+    "@types/bun": "latest"
+  },
+  "peerDependencies": {
+    "typescript": "^7.0.2"
+  },
+  "scripts": {
+  "dev": "bun --watch index.ts",
+  "typecheck": "tsc --noEmit"
+}
+}
